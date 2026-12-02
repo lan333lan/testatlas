@@ -1,0 +1,148 @@
+.ai-page {
+  display: grid;
+  grid-template-columns: 440px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.ai-page .panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-desc {
+  margin: 0 0 4px;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.ai-page label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ai-page input,
+.ai-page select,
+.ai-input {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 13px;
+  color: var(--ink);
+  background: #fbfcfe;
+  outline: none;
+  font-family: inherit;
+}
+
+.ai-page input:focus,
+.ai-page select:focus,
+.ai-input:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.ai-input {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.ai-masked {
+  color: #94a3b8;
+  font-size: 11px;
+  margin-left: 6px;
+}
+
+.ai-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.ai-actions .btn-primary {
+  height: 38px;
+  padding: 0 18px;
+}
+
+.ai-msg {
+  font-size: 12px;
+  color: #15803d;
+}
+
+.ai-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.ai-degraded {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+.ai-block {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.ai-block-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.ai-hint {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  background: #fbfcfe;
+}
+
+.ai-hint-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ai-hint-expected {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 3px;
+}
+
+.ai-empty {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.ai-text {
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #334155;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 0;
+}
+
+@media (max-width: 1000px) {
+  .ai-page {
+    grid-template-columns: 1fr;
+  }
+}
